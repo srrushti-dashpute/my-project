@@ -1,0 +1,80 @@
+
+    ====================================================
+                    YOLO TRAINING REPORT
+    ====================================================
+    
+    Generated: 2025-12-08 08:19:07
+    
+    ------------------- MODEL SUMMARY -------------------
+    • Model: YOLO (presumably YOLOv8 based on architecture)
+    • Total Layers: 129
+    • Parameters: 3,011,433
+    • Gradients: 3,011,417
+    • Computational Cost: 8.2 GFLOPs
+    
+    ------------------ TRAINING DETAILS -----------------
+    • Total Epochs: 50
+    • Training Time: 0.770 hours
+    • Image Size: 640x640
+    • Optimizer: AdamW (auto-detected)
+    • Learning Rate: 0.001429 (auto-tuned)
+    • Momentum: 0.9
+    
+    ----------------- DATASET INFORMATION ---------------
+    • Training Images: 77 + 13 backgrounds
+    • Validation Images: 77 + 13 backgrounds
+    • Corrupted Images: 1 (ignored in both sets)
+    • Classes: 3 [cheating, giving_object, normal_act]
+    
+    ----------------- TRAINING PROGRESSION --------------
+    • Initial mAP@50: 0.310 (Epoch 1)
+    • Final mAP@50: 0.878 (Epoch 50)
+    • Improvement: +183.2% over training
+    • Best mAP@50: 0.916 (on final validation with best.pt)
+    
+    • Initial mAP@50-95: 0.156 (Epoch 1)
+    • Final mAP@50-95: 0.694 (Epoch 50)
+    • Improvement: +345.0% over training
+    
+    ----------------- FINAL PERFORMANCE -----------------
+    Overall Metrics (best.pt validation):
+    • Precision: 0.813
+    • Recall: 0.830
+    • mAP@50: 0.916
+    • mAP@50-95: 0.745
+    
+    Class-wise Performance:
+    
+    1. cheating:
+       • Precision: 0.691
+       • Recall: 0.786
+       • mAP@50: 0.868
+       • mAP@50-95: 0.743
+    
+    2. giving_object:
+       • Precision: 0.913
+       • Recall: 0.703
+       • mAP@50: 0.897
+       • mAP@50-95: 0.638
+    
+    3. normal_act:
+       • Precision: 0.836
+       • Recall: 1.000
+       • mAP@50: 0.982
+       • mAP@50-95: 0.852
+    
+    ------------------- KEY OBSERVATIONS ----------------
+    1. The model showed steady improvement throughout training
+    2. Significant performance jump observed around epoch 35
+    3. 'normal_act' class achieved perfect recall (1.000)
+    4. 'giving_object' has highest precision (0.913)
+    5. Training stabilized after epoch 40 with minor fluctuations
+    
+    ------------------ RECOMMENDATIONS ------------------
+    1. Consider adding more diverse training data for 'cheating' class
+    2. Data augmentation could help improve mAP@50-95 scores
+    3. The model may benefit from longer training (75-100 epochs)
+    4. Consider class imbalance - 'normal_act' has more samples (48) vs others
+    
+    ====================================================
+    

@@ -1,0 +1,13 @@
+path: C:/Users/VISHAL/Downloads/PROJECT-24-25/PROJECT-25-26/BE Project 2025-26/Car_Park/Parking Detection/Car_parking_ML
+
+train: car_park_new/images/train
+
+val: car_park_new/images/val
+
+nc: 4
+
+names:
+- 1
+- 2
+- 3
+- Full
